@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About - Emteey Digital</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<script>
+if(localStorage.getItem("loggedIn")!=="true"){location.href="login.html";}
+function logout(){localStorage.removeItem("loggedIn");location.href="login.html";}
+</script>
+
+<header>
+  <div class="greeting"><span>About ℹ️</span></div>
+  <i class="fas fa-sign-out-alt" onclick="logout()" title="Logout"></i>
+</header>
+
+<main class="container">
+  <div class="card">
+    <h2>About Emteey Digital</h2>
+    <p>Emteey Digital is a platform where you can easily buy data at affordable prices, check pricing, and manage your transactions securely.</p>
+    <p>This demo version is designed to showcase how a digital service platform works with a simple and mobile-friendly interface.</p>
+  </div>
+</main>
+</body>
+</html>

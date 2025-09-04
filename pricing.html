@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricing - Emteey Digital</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<script>
+if(localStorage.getItem("loggedIn")!=="true"){location.href="login.html";}
+function logout(){localStorage.removeItem("loggedIn");location.href="login.html";}
+</script>
+
+<header>
+  <div class="greeting"><span>Pricing 💰</span></div>
+  <i class="fas fa-sign-out-alt" onclick="logout()" title="Logout"></i>
+</header>
+
+<main class="container">
+  <div class="card">
+    <h2>MTN</h2>
+    <p>500MB - ₦150</p>
+    <p>1GB - ₦250</p>
+    <p>2GB - ₦450</p>
+  </div>
+  <div class="card">
+    <h2>Airtel</h2>
+    <p>500MB - ₦160</p>
+    <p>1GB - ₦260</p>
+    <p>2GB - ₦470</p>
+  </div>
+  <div class="card">
+    <h2>Glo</h2>
+    <p>500MB - ₦140</p>
+    <p>1GB - ₦240</p>
+    <p>2GB - ₦430</p>
+  </div>
+  <div class="card">
+    <h2>9mobile</h2>
+    <p>500MB - ₦170</p>
+    <p>1GB - ₦270</p>
+    <p>2GB - ₦480</p>
+  </div>
+</main>
+</body>
+</html>

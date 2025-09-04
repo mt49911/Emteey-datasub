@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Buy Data - Emteey Digital</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<script>
+  if (localStorage.getItem("loggedIn") !== "true") {
+    location.href = "login.html";
+  }
+  function logout() {
+    localStorage.removeItem("loggedIn");
+    location.href = "login.html";
+  }
+</script>
+
+<header>Emteey Digital</header>
+
+<div class="auth-box">
+  <h2>Buy Data</h2>
+  <input id="phone" type="tel" placeholder="Phone Number">
+
+  <select id="network">
+    <option disabled selected>-- Select Network --</option>
+    <option>MTN</option>
+    <option>Airtel</option>
+    <option>Glo</option>
+    <option>9mobile</option>
+  </select>
+
+  <select id="plan">
+    <option disabled selected>-- Select Plan --</option>
+    <option>500MB - ₦150</option>
+    <option>1GB - ₦250</option>
+    <option>2GB - ₦450</option>
+  </select>
+
+  <button class="btn">Proceed (Demo)</button>
+  <p><a href="dashboard.html">← Back to Dashboard</a></p>
+</div>
+
+</body>
+</html>

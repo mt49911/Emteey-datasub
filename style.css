@@ -1,0 +1,153 @@
+/* ===== Base ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f6fa;
+  color: #2c3e50;
+}
+
+/* ===== Header ===== */
+header {
+  background: linear-gradient(90deg, #0b0f4e, #2b2fd4);
+  color: #fff;
+  padding: 18px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* ===== Container ===== */
+.container {
+  padding: 20px;
+  max-width: 480px;
+  margin: auto;
+}
+
+/* ===== Wallet Card ===== */
+.wallet-card {
+  background: #3b3fe0;
+  color: #fff;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+.wallet-card h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: normal;
+}
+.wallet-card .balance {
+  font-size: 26px;
+  font-weight: bold;
+  margin: 12px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.wallet-card .balance i {
+  margin-left: 8px;
+  cursor: pointer;
+}
+.wallet-card .btn {
+  background: #fff;
+  color: #3b3fe0;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.wallet-card .btn:hover {
+  background: #f0f0f0;
+}
+
+/* ===== Features ===== */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+.feature {
+  background: #fff;
+  border-radius: 18px;
+  padding: 18px 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  text-decoration: none;
+  color: #2b2fd4;
+  font-size: 12px;
+  transition: transform 0.2s;
+}
+.feature:hover {
+  transform: translateY(-3px);
+}
+.feature i {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+/* ===== Auth Pages ===== */
+.auth-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 380px;
+  margin: 40px auto;
+}
+.auth-box h2 {
+  margin-bottom: 20px;
+  color: #2b2fd4;
+}
+.auth-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.auth-box button {
+  width: 100%;
+  padding: 12px;
+  background: #2b2fd4;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.auth-box button:hover {
+  background: #1a1fbf;
+}
+.auth-box p {
+  margin-top: 15px;
+  font-size: 13px;
+}
+.auth-box a {
+  color: #2b2fd4;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ===== Cards (Pricing, Transactions, Contact, About) ===== */
+.card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.card h3 {
+  margin-top: 0;
+  color: #2b2fd4;
+}

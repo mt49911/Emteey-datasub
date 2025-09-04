@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register - Emteey Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>Emteey Digital</header>
+
+  <div class="auth-box">
+    <h2>Create Account</h2>
+    <input id="fullname" placeholder="Full Name">
+    <input id="email" type="email" placeholder="Email">
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <p>Already have an account? <a href="login.html">Login</a></p>
+  </div>
+
+  <script>
+    function register() {
+      const fullname = document.getElementById("fullname").value;
+      const email = document.getElementById("email").value;
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      if (fullname && email && username && password) {
+        alert("Registration Successful (Demo Only)");
+        localStorage.setItem("loggedIn", "true");
+        localStorage.setItem("lastLogin", new Date().toLocaleString());
+        localStorage.setItem("username", username);
+        localStorage.setItem("balance", "2000");
+        location.href = "dashboard.html";
+      } else {
+        alert("Please fill all fields");
+      }
+    }
+  </script>
+</body>
+</html>
